@@ -1,0 +1,13 @@
+territory: floripa-leste
+name: Floripa Leste / Floripa Infinita
+state: living_lab_in_formation
+first_unit: barra-da-lagoa
+moments:
+  - pulso-semanal
+  - quartas-coliving-day
+anchor_candidate: praia-mole-hotel  # sem acordo confirmado
+operational_nucleus_invited:
+  - karla-danielle-monteiro
+  - fio-barra
+  - biaa-beatriz-leite-morandi
+proof_policy: only hashes, offers, seals and proofs federate; raw data stays in owner node

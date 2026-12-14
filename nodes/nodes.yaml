@@ -1,0 +1,13 @@
+nodes:
+  - instance_id: juan-infinito-next
+    url: https://infinito-next.onrender.com
+    proof: https://infinito-next.onrender.com/proof
+    environment: test
+    network: testnet-next
+    persistent: false
+  - instance_id: floripa-leste-next
+    url: https://infinito-next-floripa.onrender.com
+    proof: https://infinito-next-floripa.onrender.com/proof
+    environment: test
+    network: testnet-next
+    persistent: false
